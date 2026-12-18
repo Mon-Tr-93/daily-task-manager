@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Task Manager | Home</title>
+  <meta name="description" content="To-Do List: a simple daily task management system to plan, track and finish your tasks.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="Daily Task Manager logo" width="40" height="40"><span>Daily Task Manager</span></a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Daily Task Management System</h1>
+          <p>A simple To-Do List that helps you plan your day, track your progress and finish what matters.</p>
+          <a class="btn" href="#demo">Try it now</a>
+        </div>
+        <img src="images/hero.jpg" alt="Checklist with ticked tasks on a blue background" width="1200" height="600">
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <h2>Key features</h2>
+        <div class="cards">
+          <article class="card"><img src="images/plan.jpg" alt="Planning checklist illustration" width="600" height="400"><div class="card-body"><h3>Plan</h3><p>Add tasks in seconds.</p></div></article>
+          <article class="card"><img src="images/track.jpg" alt="Progress tracking checklist illustration" width="600" height="400"><div class="card-body"><h3>Track</h3><p>See how many tasks are left.</p></div></article>
+          <article class="card"><img src="images/done.jpg" alt="Completed tasks checklist illustration" width="600" height="400"><div class="card-body"><h3>Finish</h3><p>Tick tasks off when done.</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="demo">
+      <div class="container">
+        <h2>Try the To-Do List</h2>
+        <div class="todo-box">
+          <form id="todo-form" class="todo-form">
+            <div class="form-row"><label for="todo-input">New task</label><input type="text" id="todo-input" name="task" placeholder="e.g. Finish the report"></div>
+            <button class="btn" type="submit">Add task</button>
+          </form>
+          <ul class="todo-list" id="todo-list"></ul>
+          <p id="todo-count" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Daily Task Manager, Hilla, Babylon, Iraq</p>
+      <p><a href="tel:+9647700000002">+964 770 000 0002</a> | <a href="contact.html">Contact us</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
